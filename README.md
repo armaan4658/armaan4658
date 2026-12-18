@@ -1,6 +1,6 @@
 ### Hi, I'm Armaan 👋
 
-Senior Software Engineer working on **real-time media**: WebRTC, signaling at scale, and voice/video infrastructure. 4+ years in production with TypeScript and Node.js, and I contribute upstream in **Go** and **Python** to [LiveKit](https://github.com/livekit/livekit), [Pion](https://github.com/pion/webrtc) and [Pipecat](https://github.com/pipecat-ai/pipecat).
+Senior Software Engineer working on **real-time media**: WebRTC, signaling at scale, and voice/video infrastructure. 5+ years in production with TypeScript and Node.js, and I contribute upstream in **Go** and **Python** to [LiveKit](https://github.com/livekit/livekit), [Pion](https://github.com/pion/webrtc) and [Pipecat](https://github.com/pipecat-ai/pipecat).
 
 📍 India (IST) · 💼 Open to remote roles and freelance work on LiveKit, WebRTC and voice agents · [Portfolio](https://armaan4658.github.io/portfolio-v2/) · [LinkedIn](https://www.linkedin.com/in/armaan-k-68ab3b206/)
 
